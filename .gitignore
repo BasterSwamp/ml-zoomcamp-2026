@@ -12,3 +12,7 @@ wheels/
 .DS_Store
 
 data/
+
+*.onnx
+*.onnx.data
+homework/09-serverless/sample.jpeg
